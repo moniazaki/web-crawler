@@ -1,0 +1,32 @@
+# FUTURE IMPROVEMENTS
+
+## Priority 1 (Critical)
+1. Distributed Termination Detection
+   - Implement Chandy Lamport snapshot algorithm
+   - Detect when all workers idle + queue empty
+   - Auto-shutdown when done
+
+2. Robots.txt Support
+   - Implement RobotsChecker class
+   - Cache robots.txt per domain
+   - Respect Crawl-delay 
+
+
+## Priority 2 (Important)
+3. URL Prioritization
+   - Implement priority queue in Kafka
+   - Important pages first
+
+4. JavaScript Rendering
+   - Integrate Puppeteer/Playwright
+
+
+Priority 3 (Nice to Have)
+5. ML Based Filtering
+   - Train a model to predict useful pages
+   - Skip low value content
+   - Improve crawl efficiency
+
+
+6. Real Time Dashboard
+    - Worker health monitoring

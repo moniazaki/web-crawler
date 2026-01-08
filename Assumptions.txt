@@ -1,0 +1,22 @@
+# ASSUMPTIONS
+
+1. Infrastructure:
+   - Kafka, Redis, MongoDB are running and accessible
+   - Network is reliable 
+   - Workers can communicate with all services
+
+2. Crawling:
+   - robots.txt compliance is respected (note: needs implementation)
+   - Same domain only 
+   - Pages < 10MB in size
+
+3. Scale:
+   - Up to 10M unique URLs
+   - Up to 100 concurrent workers
+   - Average page size: 100KB
+   - Average links per page: 50
+
+4. Operational:
+   - Workers can be stopped/started at any time
+   - Kafka retains messages for 7 days
+   - Redis can hold visited set

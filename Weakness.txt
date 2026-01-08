@@ -1,0 +1,22 @@
+# WEAKNESSES
+
+1. Lack of Prioritization:
+   - All URLs treated equally
+   - No way to prioritize important pages
+   Impact: Less important pages crawled first
+
+2. No Content Validation:
+   - Stores all HTML content
+   - No check for useful content
+   Impact: Wasted storage on error pages
+
+3. Simplistic Error Handling:
+   - Same retry logic for all errors
+   - 404s retried same as 500s
+   - Impact:Wasted resources on permanent failures
+
+4. No Crawl Budget:
+   - Can't limit pages per domain
+   - Single large site could dominate
+   - Impact: Unfair resource allocation
+

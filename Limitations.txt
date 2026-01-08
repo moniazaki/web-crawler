@@ -1,0 +1,22 @@
+# LIMITATIONS
+
+1. JavaScript Rendering:
+   - Cannot crawl JavaScript rendered content 
+
+2. Termination Detection:
+   - No distributed algorithm to detect "done"
+   - Workers don't know when ALL work is complete
+   - Manual monitoring required
+
+3. robots.txt:
+   - Not currently implemented (flag exists but not enforced)
+
+4. Memory:
+   - RateLimiter map grows unbounded
+
+
+5. Single Points of Failure:
+   - Kafka cluster down = no crawling
+   - Redis down = duplicate crawling
+   - MongoDB down = no storage
+
